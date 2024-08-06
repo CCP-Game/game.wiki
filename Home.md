@@ -1,1 +1,3 @@
-Welcome to the game wiki!
+#CCP Wiki
+
+
