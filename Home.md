@@ -18,7 +18,7 @@ This document is the central source of information for all things related to the
 
 
 ## Standup Minutes
-- 4th August 2024
+- 5th August 2024
 ### `Ben N`
 - Achieved
 Finished pert or Ai, customer interest
@@ -50,6 +50,12 @@ Some Editing and design ideas on assignment 1
 Design is somewhat subjective
 - By Next Meeting
 Finish or finalize design elements of assignment 1
+
+- 8th August 2024
+
+
+
+
 
 
 
