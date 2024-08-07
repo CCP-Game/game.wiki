@@ -51,10 +51,38 @@ Design is somewhat subjective
 - By Next Meeting
 Finish or finalize design elements of assignment 1
 
-- 8th August 2024
+- 7th August 2024
+### `Ben N`
+- Achieved
+Begun refactoring game in new Git branch
+- Blocking
+Other commitments
+- By Next Meeting
+More refactoring, begin room.cpp implementation
 
+### `Sam`
+- Achieved
+Working on getting main class working with support classes
+- Blocking
+Knowledge of C++ classes, looking through documentation
+- By Next Meeting
+get main.cpp working to run the game
 
+### `Ben D`
+- Achieved
+Cleaned up the assci numbers
+- Blocking
+C++ knowledge
+- By Next Meeting
+Looking at more assci for characters and such
 
+### `Alex`
+- Achieved
+Started workbook on Github Wiki
+- Blocking
+Other papers
+- By Next Meeting
+Make sure we are happy with assignment 1
 
 
 
