@@ -84,6 +84,29 @@ Other papers
 - By Next Meeting
 Make sure we are happy with assignment 1
 
+- 12th August 2024
+### `Ben N`
+- Achieved
+Submitted assignment 1
+- Blocking
+Other subjects
+- By Next Meeting
+Continuous integration
 
+### `Sam`
+- Achieved
+Debugging and implementing support classes
+- Blocking
+Other work
+- By Next Meeting
+get main.cpp working smoothly
+
+### `Alex`
+- Achieved
+Cover page for A1
+- Blocking
+Other work
+- By Next Meeting
+Try and get my head around CI and Unit testing
 
 
